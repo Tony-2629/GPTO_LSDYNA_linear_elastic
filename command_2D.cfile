@@ -1,0 +1,17 @@
+open d3plot "d3plot"
+ac
+state -1;
+dsf 0.000001
+top
+showtriad 0
+showlegend 0
+showtitle 0
+timestamp 0
+shortcuttoolbar hide
+nonapplic 0
+showmin 0
+showmax 0
+dimension hide
+fringe 1050
+runscript ""example1.scl""
+exit

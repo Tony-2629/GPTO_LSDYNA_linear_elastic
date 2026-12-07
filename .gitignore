@@ -1,0 +1,36 @@
+# LS-DYNA binary and output files
+d3plot*
+d3dump*
+d3thdt*
+d3eigv*
+binout*
+glstat
+matsum
+nodout
+elout
+rcforc
+spcforc
+messag*
+status.out
+adptmp*
+*.ptf
+*.ytf
+
+# LS-DYNA binary and output files
+usermat_nonlinear_explicit/lsdyna
+d3plot*
+d3dump*
+d3thdt*
+d3eigv*
+binout*
+glstat
+matsum
+nodout
+elout
+rcforc
+spcforc
+messag*
+status.out
+adptmp*
+*.ptf
+*.ytf

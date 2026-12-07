@@ -1,0 +1,110 @@
+Loading python/3.14.6
+  Loading requirement: gcc/15.3.0 tcl/9.0.4 sqlite/3.53.4
+Submitted batch job 34947368
+Submitted batch job 34947369
+Submitted batch job 34947370
+Submitted batch job 34947371
+Submitted batch job 34947372
+Submitted batch job 34947373
+Submitted batch job 34947374
+Submitted batch job 34947375
+Submitted batch job 34947376
+Submitted batch job 34947377
+Submitted batch job 34947378
+Submitted batch job 34947379
+Submitted batch job 34947380
+Submitted batch job 34947381
+Submitted batch job 34947382
+Submitted batch job 34947383
+Submitted batch job 34947384
+Submitted batch job 34947385
+Submitted batch job 34947386
+Submitted batch job 34947387
+Submitted batch job 34947388
+Submitted batch job 34947389
+Submitted batch job 34947390
+Submitted batch job 34947391
+Submitted batch job 34947392
+Submitted batch job 34947393
+Submitted batch job 34947394
+Submitted batch job 34947395
+Submitted batch job 34947396
+Submitted batch job 34947397
+Submitted batch job 34947398
+Submitted batch job 34947399
+Submitted batch job 34947400
+Submitted batch job 34947401
+Submitted batch job 34947402
+Submitted batch job 34947403
+Submitted batch job 34947404
+Submitted batch job 34947405
+Submitted batch job 34947406
+Submitted batch job 34947407
+Submitted batch job 34947408
+Submitted batch job 34947409
+Submitted batch job 34947410
+Submitted batch job 34947411
+Submitted batch job 34947412
+Submitted batch job 34947413
+Submitted batch job 34947414
+Submitted batch job 34947415
+Submitted batch job 34947416
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/functions.py:902: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+initialized 2d initial design with 16 points and 8 bars
+
+Writing data for finite difference sensitivities...
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/0/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/1/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/2/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/3/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/4/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/5/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/6/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/7/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/8/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/9/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/10/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/11/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/12/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/13/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/14/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/15/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/16/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/17/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/18/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/19/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/20/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/21/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/22/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/23/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/24/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/25/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/26/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/27/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/28/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/29/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/30/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/31/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/32/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/33/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/34/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/35/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/36/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/37/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/38/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/39/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/40/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/41/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/42/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/43/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/44/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/45/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/46/kill_by_pid
+/home/tan22006/Tony_Nguyen/LS_DYNA/GPTO_DFM_sensitivity/design_sensitivity/47/kill_by_pid
+All runs complete.
+Iteration: 1
+	Compliance: 0.004326085745557027
+	Volume fra: 0.020829486078951215
+It. 1, Obj= [0.00432609], ConsViol = [0.]
+Elapsed time: 15.641740870894864

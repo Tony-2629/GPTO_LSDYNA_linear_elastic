@@ -1,0 +1,96 @@
+$# LS-PrePost command file created by LS-PrePost(R) V4.10.5-23Jun2023 -64bit-Linux
+$# Created on Oct-25-2023 (13:34:30)
+open d3plot "/data/LS_DYNA/Sandwich_Panel_3D_multicase/Case_II/d3plot"
+ac
+raxz 
+ac
+back
+isometric x
+featuretree show 0
+rayz ; raxz 
+ac
+print png "/data/LS_DYNA/Sandwich_Panel_3D_multicase/Case_II/BC.png" gamma 1.02 opaque enlisted "OGL1x1" 
+open d3plot "/data/LS_DYNA/Sandwich_Panel_3D_multicase/Case_II/d3plot"
+ac
+raoff 
+ac
+state +1;
+dsf 0.001 
+genselect target element
+fringe 1074
+pfringe
+genselect target element
+unblank all 19
+genselect element add fringe in 0 0.02
+blank selection
+featuretree show 1 all
+-M X3
+featuretree show 0
+ac
+ac
+print png "/data/LS_DYNA/Sandwich_Panel_3D_multicase/Exported_Images/iso_2.png" gamma 1.02 opaque enlisted "OGL1x1" 
+front
+ac
+print png "/data/LS_DYNA/Sandwich_Panel_3D_multicase/Exported_Images/side_zy_2.png" gamma 1.02 opaque enlisted "OGL1x1" 
+left
+print png "/data/LS_DYNA/Sandwich_Panel_3D_multicase/Exported_Images/side_zx_2.png" gamma 1.02 opaque enlisted "OGL1x1" 
+mesh on
+top
+genselect target element
+loadstate 2;
+loadquat 0.000000 0.000000 0.000000 1.000000;
+loadgrot 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 ;
+loadzoom 1.103436;
+loadpan 2.609269 0.133156;
+loadeyepos 0.000000 0.000000 0.000000;
+loadupvect 0.000000 1.000000 0.000000;
+genselect element add region in 0.250820 0.928183 0.316393 0.665941
+blank selection
+loadstate 2;
+loadquat 0.000000 0.000000 0.000000 1.000000;
+loadgrot 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 ;
+loadzoom 1.103436;
+loadpan 2.609269 0.133156;
+loadeyepos 0.000000 0.000000 0.000000;
+loadupvect 0.000000 1.000000 0.000000;
+genselect element add region in 0.244809 0.931447 0.579235 0.107726
+blank selection
+loadstate 2;
+loadquat 0.000000 0.000000 0.000000 1.000000;
+loadgrot 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 ;
+loadzoom 1.103436;
+loadpan 2.609269 0.133156;
+loadeyepos 0.000000 0.000000 0.000000;
+loadupvect 0.000000 1.000000 0.000000;
+genselect element add region in 0.580874 0.097933 0.571038 0.089227
+blank selection
+unblank all 19
+unblank all 19
+genselect element add fringe in 0 0.02
+blank selection
+top
+zin  0.244809 0.075082 0.473224 0.614799
+ac
+loadstate 2;
+loadquat 0.000000 0.000000 0.000000 1.000000;
+loadgrot 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 ;
+loadzoom 1.406250;
+loadpan 4.857175 0.931517;
+loadeyepos 0.000000 0.000000 0.000000;
+loadupvect 0.000000 1.000000 0.000000;
+genselect element add region in 0.264481 0.835691 0.537158 0.134929
+blank selection
+loadstate 2;
+loadquat 0.000000 0.000000 0.000000 1.000000;
+loadgrot 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 0.000000 0.000000 0.000000 0.000000 1.000000 ;
+loadzoom 1.406250;
+loadpan 4.857175 0.931517;
+loadeyepos 0.000000 0.000000 0.000000;
+loadupvect 0.000000 1.000000 0.000000;
+genselect element add region in 0.482514 0.831338 0.666667 0.326442
+blank selection
+isometric x
+perspective
+print png "/data/LS_DYNA/Sandwich_Panel_3D_multicase/Exported_Images/1_cell.png" gamma 1.02 opaque enlisted "OGL1x1" 
+featuretree show 1 all
++M X3

@@ -1,0 +1,9 @@
+$# LS-PrePost command file created by LS-PrePost(R) V4.10.5-23Jun2023 -64bit-Linux
+$# Created on Nov-14-2023 (08:59:39)
+open keyword "/data/LS_DYNA/Sandwich_Panel_3D_multicase/Case_I/GPTO_Sandwich_Panel_3D_Case_I.k"
+Message 1
+Message 0
+open d3plot "/data/LS_DYNA/Sandwich_Panel_3D_multicase/output_files/d3plot"
+genselect target element
+fringe 1074
+pfringe

@@ -1,0 +1,16 @@
+ LS-DYNA keyword deck by LS-PrePost                                      
+                    ls-dyna smp d R14 R14.0_515_8a12796 date 12/12/2022
+
+ n o d a l   f o r c e/e n e r g y    o u t p u t  t=   0.00000E+00
+
+ discrete nodal point forces 
+
+ nd#      66  xforce=   0.0000E+00   yforce=   0.0000E+00  zforce=   0.0000E+00   energy=   0.0000E+00 xmoment=   0.0000E+00 ymoment=   0.0000E+00 zmoment=   0.0000E+00
+              xtotal=   0.0000E+00   ytotal=   0.0000E+00  ztotal=   0.0000E+00   etotal=   0.0000E+00
+
+ n o d a l   f o r c e/e n e r g y    o u t p u t  t=   1.00000E+00
+
+ discrete nodal point forces 
+
+ nd#      66  xforce=   0.0000E+00   yforce=  -1.0000E-01  zforce=   0.0000E+00   energy=   5.9303E-01 xmoment=   0.0000E+00 ymoment=   0.0000E+00 zmoment=   0.0000E+00
+              xtotal=   0.0000E+00   ytotal=  -1.0000E-01  ztotal=   0.0000E+00   etotal=   5.9303E-01
